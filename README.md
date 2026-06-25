@@ -19,9 +19,9 @@ I specialize in **React, Next.js, NestJS, and TypeScript** and have hands-on exp
 
 | Project | Description | Stack | Users |
 |---|---|---|---|
-| [**MatchTamils**](https://www.matchtamils.com) | AI-powered matrimony platform | Next.js, NestJS, PostgreSQL, DigitalOcean | 500+ |
-| [**Zenoff**](https://www.zenoff.io) | Employee Management System (SaaS) | Next.js, NestJS, PostgreSQL, Redis, AWS | Live |
-| [**GeniusBees**](https://www.geniusbees.com) | Interactive educational platform | React.js, Node.js, TypeScript, MUI | Live |
+| [**MatchTamils**](https://www.matchtamils.com) ・ [repo](https://github.com/satheeskaran-bala/matchtamils) | AI-powered matrimony platform | Next.js, NestJS, PostgreSQL, DigitalOcean | 500+ |
+| [**Zenoff**](https://www.zenoff.io) ・ [repo](https://github.com/satheeskaran-bala/zenoff) | Employee Management System (SaaS) | Next.js, NestJS, PostgreSQL, Redis, AWS | Live |
+| [**GeniusBees**](https://www.geniusbees.com) ・ [repo](https://github.com/satheeskaran-bala/geniusbees) | Interactive educational platform | React.js, Node.js, TypeScript, MUI | Live |
 
 ---
 
@@ -63,5 +63,6 @@ I specialize in **React, Next.js, NestJS, and TypeScript** and have hands-on exp
 ---
 
 
+---
 
 *Open to full-time remote roles and freelance projects. Feel free to reach out.*
